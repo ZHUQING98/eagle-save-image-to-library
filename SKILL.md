@@ -1,6 +1,6 @@
 ---
 name: eagle-save-image-to-library
-description: Save images into Eagle through MCP with deterministic URL ingestion, Pinterest pin normalization, tagging, folder placement, and result verification. Use when users ask to collect web images, screenshots, or reference pictures directly into Eagle, especially prompts like "保存到 Eagle", "导入图片到 Eagle", "批量抓图入库", or when raw Pinterest links fail with file-format errors.
+description: 通过 MCP 保存图片到 Eagle 库 - 确定性 URL 获取、Pinterest 链接标准化、标签、文件夹放置和结果验证。用于收集网页图片、截图或参考资料入库。
 ---
 
 # Eagle Image Save To Library
