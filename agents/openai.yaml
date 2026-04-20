@@ -1,0 +1,4 @@
+interface:
+  display_name: "Eagle Image Saver"
+  short_description: "通过 Eagle MCP 将图片保存到素材库"
+  default_prompt: "Use $eagle-save-image-to-library to import Pinterest or image URLs into Eagle by resolving direct image links first, then return item IDs and failures."
